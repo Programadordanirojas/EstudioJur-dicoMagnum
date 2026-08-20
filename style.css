@@ -137,7 +137,8 @@ textarea:focus-visible{
   width: 46px;
   height: 46px;
   border-radius: 90%;
-  object-fit: cover;
+  object-fit: contain;
+  background: var(--color-white);
   border: 1px solid rgba(212,175,55,.4);
 }
 
@@ -623,6 +624,13 @@ textarea:focus-visible{
   font-size: 13px;
   color: var(--color-text-dark-muted);
   max-width: 240px;
+}
+
+.equipo-rol{
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  color: var(--color-gold-dark) !important;
 }
 
 /* ============================================
@@ -1132,6 +1140,12 @@ body{
 .why-item p{
   font-size: 13.5px;
   color: var(--color-text-muted);
+}
+
+.why-item-wide{
+  grid-column: 1 / -1;
+  max-width: 640px;
+  margin: 0 auto;
 }
 
 /* ---------- Cobertura ---------- */

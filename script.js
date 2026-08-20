@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function tick(){
       if (!paused && !document.hidden) {
-        slider.scrollLeft += 0.6;
+        slider.scrollLeft += 1;
         const half = track.scrollWidth / 2;
         if (slider.scrollLeft >= half) {
           slider.scrollLeft -= half;
